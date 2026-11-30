@@ -1,0 +1,19 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #12324a;
+  overflow: hidden;
+}
+
+#sea {
+  display: block;
+  width: 1280px;
+  height: 480px;
+  cursor: crosshair;
+}
+
+#selftest {
+  position: absolute;
+  left: -9999px;
+  top: -9999px;
+}
